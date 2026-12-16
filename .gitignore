@@ -1,0 +1,11 @@
+# SQL Server database files
+*.mdf
+*.ldf
+
+# Temporary files
+~$*
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
